@@ -1,0 +1,20 @@
+title: NullHypothesisLab-Signal
+description: Independent quantitative research archive — market microstructure, statistical arbitrage, and systematic trading systems.
+url: "https://nullhypothesislab-signal.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+
+nav:
+  - title: Archive
+    url: /
+  - title: Research Notes
+    url: /notes/
+  - title: Empirical Studies
+    url: /studies/
+  - title: Tools
+    url: /tools/
+  - title: Paper Trading
+    url: /paper-trading/
+  - title: About
+    url: /about/
